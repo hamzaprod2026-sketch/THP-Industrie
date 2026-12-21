@@ -1,0 +1,8 @@
+{
+  "name": "thp-industrie-site",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "python -m http.server 8000"
+  }
+}
